@@ -22,4 +22,4 @@ The main Micropython website.  Go here to look for information about Micropython
 
 1. [Important early forum thread re development of the micropyGPS code](https://forum.micropython.org/viewtopic.php?t=452)  To date (June 2022) I have not fully reiewed the content of this thread but on the face of it, it seems very important!
 2. [micropyGPS on Github](https://github.com/inmcm/micropyGPS)  Where it all started for this project.  Look here first for answers to all things micropyGPS
-
+3. [Tech to Tinker Blogspot on their micropyGPS/ESP32 Project](https://techtotinker.blogspot.com/2021/09/047-micropython-technotes-e108-gps.html)  A useful project reference as it features both the ESP32, Micropython and the micropyGPS code.
