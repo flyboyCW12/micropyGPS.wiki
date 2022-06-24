@@ -13,6 +13,7 @@ To that end here is a list of important links to information sources with a brie
 1. [MicroPython Website](https://micropython.org/)
 The main Micropython website.  Go here to look for information about Micropython if you can't find answers here (i.e. often the case)
 2. [Python - Helpful Docs on Work with Unicode](https://docs.python.org/3.10/howto/unicode.html)  !To be reviewed asap!
+3. [The Python Tutorial from Python Docs](https://docs.python.org/3.10/tutorial/)  A definitive reference work on Python coding
 
 ## Development Boards (ESP32 and ESP8266 its predecessor)
 
