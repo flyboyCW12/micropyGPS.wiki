@@ -2,7 +2,7 @@
 
 _First a big thanks to all those who contributed to the micropyGPS effort this far.  "I fly on the wings of eagles" as they say._
 
-This is a humble project (an apaptation of the micropyGPS concept) is aimed at addressing my own requirements for a stand-alone GPS Beacon to meet legal requirements when flying model aeroplanes (drones - ugh!) in France.
+This is a humble project (an apaptation of the micropyGPS concept) aimed at addressing my own requirements for a stand-alone GPS Beacon to meet legal requirements when flying model aeroplanes (drones - ugh!) in France.
 
 I hope this wiki will help to keeps the project thinking clear and in addition facilitate the tracking of where the inspiration and information used has come from.
 
