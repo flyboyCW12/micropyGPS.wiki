@@ -1,6 +1,6 @@
 # Welcome to the flyboyCW12 micropyGPS wiki!
 
-_First a big thanks to all those who contributed to the micropyGPS effort.  "I fly on the wings of eagles" as they say._
+_First a big thanks to all those who contributed to the micropyGPS effort this far.  "I fly on the wings of eagles" as they say._
 
 This is a humble project aimed at addressing my own requirements for a stand-alone GPS Beacon to meet legal requirements when flying model aeroplanes (drones - ugh!) in France.
 
@@ -12,4 +12,13 @@ To that end here is a list of important links to information sources with a brie
 
 1. [MicroPython Website](https://micropython.org/)
 The main Micropython website.  Go here to look for information about Micropython if you can't find answers here (i.e. often the case)
-2. 
+
+## Development Boards (ESP32 and ESP8266 its predecessor)
+
+1. [Quick Guide to the ESP8266 board](https://docs.micropython.org/en/latest/esp8266/quickref.html)  This board pre-dated the ESP32 board which is what is being used for this project.  That said a lot of the content is still relevant to the ESP32 board and is covered more deeply in this document.  Worth checking out
+2. [Quick Guide to the ESP32 Board](https://docs.micropython.org/en/latest/esp32/quickref.html)  The main micropython reference document to get you started with writing code for the ESP32 board
+
+## MicropyGPS Related Links
+
+1. [Important early forum thread re development of the micropyGPS code](https://forum.micropython.org/viewtopic.php?t=452)  To date (June 2022) I have not fully reiewed the content of this thread but on the face of it, it seems very important!
+
