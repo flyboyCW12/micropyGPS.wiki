@@ -29,4 +29,4 @@ The main Micropython website.  Go here to look for information about Micropython
 ## NMEA-0183 Related
 
 1. [NMEA-0183 Wiki Page](https://en.wikipedia.org/wiki/NMEA_0183)  An introduction to the 0183 standard.  More information is needed I suspect!
-2. [James Madison University Computer Science Pages](https://w3.cs.jmu.edu/bernstdh/web/common/help/nmea-sentences.php)Quite a good summary (I think) of the important sentences being transmitted by GPS sensors. 
+2. [James Madison University Computer Science Pages](https://w3.cs.jmu.edu/bernstdh/web/common/help/nmea-sentences.php)  Quite a good summary (I think) of the important sentences being transmitted by GPS sensors. 
