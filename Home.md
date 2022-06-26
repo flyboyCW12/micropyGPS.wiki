@@ -19,6 +19,7 @@ The main Micropython website.  Go here to look for information about Micropython
 
 1. [Quick Guide to the ESP8266 board](https://docs.micropython.org/en/latest/esp8266/quickref.html)  This board pre-dated the ESP32 board which is what is being used for this project.  That said a lot of the content is still relevant to the ESP32 board and is covered more deeply in this document.  Worth checking out
 2. [Quick Guide to the ESP32 Board](https://docs.micropython.org/en/latest/esp32/quickref.html)  The main micropython reference document to get you started with writing code for the ESP32 board
+3. [Random Nerd Tutorials on ESP32 Pin Outs](https://randomnerdtutorials.com/esp32-pinout-reference-gpios/)  A very good reference site.
 
 ## MicropyGPS Related Links
 
