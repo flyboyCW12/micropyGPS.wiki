@@ -31,3 +31,7 @@ The main Micropython website.  Go here to look for information about Micropython
 
 1. [NMEA-0183 Wiki Page](https://en.wikipedia.org/wiki/NMEA_0183)  An introduction to the 0183 standard.  More information is needed I suspect!
 2. [James Madison University Computer Science Pages](https://w3.cs.jmu.edu/bernstdh/web/common/help/nmea-sentences.php)  Quite a good summary (I think) of the important sentences being transmitted by GPS sensors. 
+
+## GPS Hardware/Software
+
+1.  Beitian BN-180 GPS Sensor.  The manufacturers have been asked where one can download a copy of the installation manual (software set up etc.)  One source indicated that there was no flash on this device so storing set up data would not be possible.  However the defaults are understood to be 9600 baud and NMEA protocol.  It must be possible to change that surely - question is how?
